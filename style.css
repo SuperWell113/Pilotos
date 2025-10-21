@@ -1,0 +1,173 @@
+/* Reset básico */
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0a0a0a;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 60px;
+  background-color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.8);
+}
+
+header .logo {
+  font-weight: 700;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  color: #d32f2f;
+  cursor: pointer;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 8px 12px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: #d32f2f;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  margin-top: 60px;
+  position: relative;
+  height: 80vh;
+  background: url('https://cdn.pixabay.com/photo/2016/11/21/15/53/formula-1-1846458_1280.jpg') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 5vw;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 13, 13, 0.7);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  line-height: 1.4;
+  color: #ccc;
+}
+
+.hero-content button {
+  background-color: #d32f2f;
+  border: none;
+  padding: 1rem 2rem;
+  font-weight: 700;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: background-color 0.3s ease;
+}
+
+.hero-content button:hover {
+  background-color: #b12727;
+}
+
+/* SEÇÃO DE LINKS PRINCIPAIS */
+.quick-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 3rem 5vw;
+}
+
+.quick-link {
+  background: #1a1a1a;
+  border-radius: 12px;
+  flex: 1;
+  max-width: 300px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.quick-link:hover {
+  background-color: #d32f2f;
+}
+
+.quick-link h2 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.quick-link p {
+  color: #ddd;
+  font-size: 1rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  color: #777;
+  font-size: 0.9rem;
+  background-color: #111;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero {
+    height: 60vh;
+    padding-left: 3vw;
+  }
+
+  .quick-links {
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 2rem 2vw;
+  }
+
+  .quick-link {
+    max-width: 100%;
+  }
+}
